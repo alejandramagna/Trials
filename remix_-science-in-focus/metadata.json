@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Science In-Focus",
+  "description": "An interactive scientific communication tutorial covering the Scientific Method, Scientific Journals, The Abstract, and The Scientific Paper with integrated quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
